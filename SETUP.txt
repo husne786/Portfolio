@@ -1,0 +1,8 @@
+PORTFOLIO SETUP
+
+1. Keep index.html and image files in the same folder.
+2. Add your latest resume PDF as resume.pdf.
+3. The contact form uses the Formspree endpoint already in index.html.
+4. Formspree submissions go to the email configured in your Formspree account.
+5. Upload the folder contents to GitHub Pages/Netlify.
+6. Project cards use verified GitHub repository links unless a real live demo is available.

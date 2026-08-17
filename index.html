@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shaik Husne Fatima — CSE (AI & ML) student, aspiring Data Analyst and developer. Portfolio of data analytics, web and mobile projects.">
+  <meta name="keywords" content="Shaik Husne Fatima, Data Analyst, Python, SQL, Power BI, Excel, Flutter, React, Portfolio">
+  <meta name="author" content="Shaik Husne Fatima">
+  <meta name="theme-color" content="#070b14">
+  <meta property="og:title" content="Shaik Husne Fatima | Aspiring Data Analyst">
+  <meta property="og:description" content="Data Analytics portfolio featuring Excel, SQL, Python, Power BI and real-world projects.">
+  <meta property="og:image" content="profile2.jpeg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="profile2.jpeg" type="image/jpeg">
+  <title>Shaik Husne Fatima | Data Analyst & Developer</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+  <style>
+    :root{
+      --bg:#070b14;
+      --panel:rgba(15,23,42,.68);
+      --line:rgba(148,163,184,.14);
+      --cyan:#22d3ee;
+      --blue:#3b82f6;
+      --text:#e5eefb;
+      --muted:#94a3b8;
+    }
+    *{scroll-behavior:smooth}
+    body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text)}
+    .heading{font-family:"Space Grotesk",sans-serif}
+    .glass{background:var(--panel);backdrop-filter:blur(18px);border:1px solid var(--line)}
+    .grid-bg{
+      background-image:linear-gradient(rgba(34,211,238,.045) 1px,transparent 1px),
+                       linear-gradient(90deg,rgba(34,211,238,.045) 1px,transparent 1px);
+      background-size:48px 48px;
+    }
+    .hero-glow{
+      background:
+        radial-gradient(circle at 15% 25%,rgba(34,211,238,.16),transparent 30%),
+        radial-gradient(circle at 85% 40%,rgba(59,130,246,.16),transparent 30%);
+    }
+    .gradient-text{background:linear-gradient(90deg,#67e8f9,#60a5fa,#c084fc);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .card{transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+    .card:hover{transform:translateY(-8px);box-shadow:0 24px 70px rgba(0,0,0,.35);border-color:rgba(34,211,238,.38)}
+    .nav-link{position:relative}
+    .nav-link:after{content:"";position:absolute;left:0;bottom:-7px;width:0;height:2px;background:var(--cyan);transition:.25s}
+    .nav-link:hover:after,.nav-link.active:after{width:100%}
+    .tag{border:1px solid rgba(148,163,184,.15);background:rgba(15,23,42,.72)}
+    .project-visual{background:linear-gradient(135deg,rgba(34,211,238,.16),rgba(59,130,246,.08) 45%,rgba(168,85,247,.12))}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.show{opacity:1;transform:none}
+    .pulse-dot{box-shadow:0 0 0 0 rgba(52,211,153,.7);animation:pulse 2s infinite}
+    @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+    .float{animation:float 5s ease-in-out infinite}
+    @keyframes float{50%{transform:translateY(-8px)}}
+    .shine{position:relative;overflow:hidden}
+    .shine:before{content:"";position:absolute;inset:-100% 45% -100% -45%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.12),transparent);transform:rotate(18deg);transition:.7s}
+    .shine:hover:before{left:110%}
+    .filter-btn.active{background:linear-gradient(90deg,#06b6d4,#2563eb);color:white;border-color:transparent}
+    .modal{display:none}
+    .modal.open{display:flex}
+    .backtop{opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s}
+    .backtop.show{opacity:1;pointer-events:auto;transform:none}
+    .mobile-menu{display:none}
+    .mobile-menu.open{display:block}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+    @media(max-width:767px){
+      .hero-title{font-size:3.35rem;line-height:.95}
+      .mobile-menu{background:rgba(7,11,20,.96);backdrop-filter:blur(18px)}
+    }
+  </style>
+</head>
+
+<body class="overflow-x-hidden">
+  <!-- NAVBAR -->
+  <header class="fixed top-0 left-0 right-0 z-50 border-b border-slate-800/60 bg-[#070b14]/80 backdrop-blur-xl">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-6 py-4 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <span class="w-10 h-10 rounded-2xl bg-gradient-to-br from-cyan-400 to-blue-600 grid place-items-center font-extrabold">HF</span>
+        <span class="heading font-bold tracking-tight text-lg sm:text-xl">HUSNE FATIMA</span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-7 text-sm text-slate-300">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certificates</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <a href="https://github.com/husne786" target="_blank" rel="noopener noreferrer"
+           class="hidden sm:inline-flex px-4 py-2 rounded-xl border border-cyan-400/30 text-cyan-300 hover:bg-cyan-400/10 transition">
+          <i class="fa-brands fa-github mr-2"></i> GitHub
+        </a>
+        <a href="#contact" class="px-4 py-2 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 font-semibold hover:brightness-110 transition">Let's Talk</a>
+        <button id="menuBtn" class="md:hidden w-10 h-10 rounded-xl border border-slate-700 text-slate-200" aria-label="Open menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileMenu" class="mobile-menu md:hidden border-t border-slate-800/70">
+      <div class="px-5 py-4 grid gap-4 text-slate-200">
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a>
+        <a href="#projects">Projects</a><a href="#certifications">Certificates</a><a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="home">
+    <section class="min-h-screen grid-bg hero-glow relative flex items-center pt-28 pb-16">
+      <div class="absolute inset-0 pointer-events-none overflow-hidden">
+        <div class="absolute w-72 h-72 rounded-full bg-cyan-400/10 blur-3xl -top-20 -left-20"></div>
+        <div class="absolute w-96 h-96 rounded-full bg-blue-500/10 blur-3xl bottom-0 right-0"></div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 w-full grid lg:grid-cols-[1.15fr_.85fr] gap-12 items-center relative z-10">
+        <div class="reveal">
+          <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full border border-emerald-400/20 bg-emerald-400/5 text-emerald-300 text-xs sm:text-sm font-semibold tracking-wider">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 pulse-dot"></span>
+            OPEN TO OPPORTUNITIES
+          </div>
+
+          <p class="mt-7 text-cyan-300 font-semibold tracking-[.25em] text-xs sm:text-sm">ASPIRING DATA ANALYST • CSE (AI &amp; ML)</p>
+          <h1 class="heading hero-title text-6xl sm:text-7xl lg:text-[6.7rem] font-extrabold tracking-[-.06em] mt-4">
+            Shaik<br><span class="gradient-text">Husne Fatima</span>
+          </h1>
+
+          <p class="mt-7 text-xl sm:text-2xl text-slate-300 max-w-2xl leading-relaxed">
+            I analyze data, build interactive dashboards, and turn raw information into clear business insights using
+            <span class="text-white font-semibold">Excel, SQL, Python and Power BI.</span>
+          </p>
+
+          <div class="mt-8 flex flex-wrap gap-3">
+            <span class="tag px-4 py-2 rounded-full text-sm">Python</span>
+            <span class="tag px-4 py-2 rounded-full text-sm">SQL</span>
+            <span class="tag px-4 py-2 rounded-full text-sm">Power BI</span>
+            <span class="tag px-4 py-2 rounded-full text-sm">Excel</span>
+            <span class="tag px-4 py-2 rounded-full text-sm">Flutter</span>
+            <span class="tag px-4 py-2 rounded-full text-sm">React</span>
+          </div>
+
+          <div class="mt-9 flex flex-wrap gap-4">
+            <a href="#projects" class="shine px-6 py-3.5 rounded-2xl bg-white text-slate-950 font-bold hover:scale-[1.02] transition">
+              Explore Projects <i class="fa-solid fa-arrow-right ml-2"></i>
+            </a>
+            <a href="resume.pdf" download class="px-6 py-3.5 rounded-2xl border border-cyan-400/50 text-cyan-300 font-bold hover:bg-cyan-400/10 transition">
+              <i class="fa-solid fa-file-arrow-down mr-2"></i>Download Resume
+            </a>
+          </div>
+
+          <div class="mt-9 flex flex-wrap items-center gap-5 text-slate-400">
+            <a href="https://github.com/husne786" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 transition"><i class="fa-brands fa-github mr-2"></i>GitHub</a>
+            <a href="https://linkedin.com/in/shaikhusnefatima" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 transition"><i class="fa-brands fa-linkedin mr-2"></i>LinkedIn</a>
+            <a href="mailto:shaikhusnefatima@gmail.com" class="hover:text-cyan-300 transition"><i class="fa-solid fa-envelope mr-2"></i>Email</a>
+          </div>
+        </div>
+
+        <div class="reveal flex justify-center lg:justify-end">
+          <div class="relative float">
+            <div class="absolute -inset-5 rounded-[3rem] bg-gradient-to-br from-cyan-400/25 via-blue-500/10 to-purple-500/20 blur-2xl"></div>
+            <div class="relative p-2 rounded-[2.7rem] border border-cyan-300/20 bg-slate-950/60">
+              <img src="profile2.jpeg" alt="Shaik Husne Fatima" class="w-56 sm:w-64 lg:w-72 aspect-[4/5] object-cover rounded-[2.25rem]">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-24 border-t border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6">
+        <div class="reveal max-w-3xl">
+          <p class="text-cyan-300 text-sm font-bold tracking-[.22em]">01 / ABOUT</p>
+          <h2 class="heading text-4xl sm:text-6xl font-bold mt-3">A developer who thinks in data.</h2>
+          <p class="text-slate-400 text-lg mt-6 leading-8">
+            I’m a B.Tech CSE (AI &amp; ML) student at RV Institute of Technology, building practical skills across
+            data analytics, web development and mobile application development. I enjoy cleaning data, finding patterns,
+            building dashboards and creating simple user-focused applications.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-12">
+          <div class="card glass rounded-3xl p-7 reveal"><i class="fa-solid fa-chart-line text-2xl text-cyan-300"></i><div class="text-2xl font-bold mt-5">Data Analysis</div><p class="text-slate-400 mt-2">Excel, SQL and Python for cleaning, EDA and business insights.</p></div>
+          <div class="card glass rounded-3xl p-7 reveal"><i class="fa-solid fa-chart-pie text-2xl text-blue-300"></i><div class="text-2xl font-bold mt-5">Data Visualization</div><p class="text-slate-400 mt-2">Power BI, Excel dashboards and clear analytical storytelling.</p></div>
+          <div class="card glass rounded-3xl p-7 reveal"><i class="fa-solid fa-database text-2xl text-purple-300"></i><div class="text-2xl font-bold mt-5">SQL &amp; Databases</div><p class="text-slate-400 mt-2">Querying, aggregation and working with structured data.</p></div>
+          <div class="card glass rounded-3xl p-7 reveal"><i class="fa-solid fa-code text-2xl text-emerald-300"></i><div class="text-2xl font-bold mt-5">Development</div><p class="text-slate-400 mt-2">Web and mobile development with HTML, CSS, JavaScript and Flutter.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="py-24 bg-slate-950/50 border-y border-slate-800/70">
+      <div class="max-w-5xl mx-auto px-5 sm:px-6">
+        <div class="reveal text-center">
+          <p class="text-cyan-300 text-sm font-bold tracking-[.22em]">02 / EXPERIENCE</p>
+          <h2 class="heading text-4xl sm:text-6xl font-bold mt-3">Hands-on experience</h2>
+        </div>
+
+        <div class="mt-14 space-y-6">
+          <article class="card glass rounded-3xl p-7 sm:p-9 reveal">
+            <div class="flex flex-col md:flex-row md:justify-between gap-6">
+              <div>
+                <div class="flex items-center gap-4">
+                  <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-600 grid place-items-center font-extrabold">ET</div>
+                  <div><h3 class="text-2xl font-bold">Web Development Intern</h3><p class="text-cyan-300">Elewayte Technologies • 2 Months</p></div>
+                </div>
+                <ul class="mt-6 space-y-2 text-slate-300 list-disc list-inside">
+                  <li>Worked with HTML, CSS and PHP on responsive web pages.</li>
+                  <li>Integrated 10+ responsive pages for the TravelQuest website.</li>
+                  <li>Improved UI implementation and gained team-based development experience.</li>
+                </ul>
+              </div>
+              <div class="flex flex-wrap gap-2 md:max-w-[180px] md:justify-end content-start">
+                <span class="tag rounded-full px-3 py-1 text-xs">HTML5</span><span class="tag rounded-full px-3 py-1 text-xs">CSS3</span><span class="tag rounded-full px-3 py-1 text-xs">PHP</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card glass rounded-3xl p-7 sm:p-9 reveal">
+            <div class="flex flex-col md:flex-row md:justify-between gap-6">
+              <div>
+                <div class="flex items-center gap-4">
+                  <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-purple-500 to-pink-600 grid place-items-center font-extrabold">GA</div>
+                  <div><h3 class="text-2xl font-bold">Mobile Application Developer Intern</h3><p class="text-cyan-300">GaganApps • 6 Months</p></div>
+                </div>
+                <ul class="mt-6 space-y-2 text-slate-300 list-disc list-inside">
+                  <li>Developed frontend screens for a Property Management System using Flutter and Dart.</li>
+                  <li>Designed and implemented 15+ mobile application screens.</li>
+                  <li>Collaborated with the development team on frontend features and UI/UX implementation.</li>
+                </ul>
+              </div>
+              <div class="flex flex-wrap gap-2 md:max-w-[180px] md:justify-end content-start">
+                <span class="tag rounded-full px-3 py-1 text-xs">Flutter</span><span class="tag rounded-full px-3 py-1 text-xs">Dart</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="py-24">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6">
+        <div class="reveal">
+          <p class="text-cyan-300 text-sm font-bold tracking-[.22em]">03 / SKILLS</p>
+          <h2 class="heading text-4xl sm:text-6xl font-bold mt-3">Technical toolkit</h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mt-12">
+          <div class="card glass rounded-3xl p-7 reveal"><h3 class="font-bold text-lg"><i class="fa-solid fa-chart-line text-cyan-300 mr-2"></i>Data Analytics</h3><div class="flex flex-wrap gap-2 mt-5"><span class="tag rounded-full px-3 py-2 text-sm">Excel</span><span class="tag rounded-full px-3 py-2 text-sm">SQL</span><span class="tag rounded-full px-3 py-2 text-sm">Python</span><span class="tag rounded-full px-3 py-2 text-sm">Pandas</span><span class="tag rounded-full px-3 py-2 text-sm">NumPy</span></div></div>
+          <div class="card glass rounded-3xl p-7 reveal"><h3 class="font-bold text-lg"><i class="fa-solid fa-chart-pie text-emerald-300 mr-2"></i>Business Intelligence</h3><div class="flex flex-wrap gap-2 mt-5"><span class="tag rounded-full px-3 py-2 text-sm">Power BI</span><span class="tag rounded-full px-3 py-2 text-sm">Excel Dashboards</span><span class="tag rounded-full px-3 py-2 text-sm">Data Visualization</span><span class="tag rounded-full px-3 py-2 text-sm">EDA</span></div></div>
+          <div class="card glass rounded-3xl p-7 reveal"><h3 class="font-bold text-lg"><i class="fa-solid fa-laptop-code text-blue-300 mr-2"></i>Web</h3><div class="flex flex-wrap gap-2 mt-5"><span class="tag rounded-full px-3 py-2 text-sm">HTML5</span><span class="tag rounded-full px-3 py-2 text-sm">CSS3</span><span class="tag rounded-full px-3 py-2 text-sm">JavaScript</span><span class="tag rounded-full px-3 py-2 text-sm">React</span><span class="tag rounded-full px-3 py-2 text-sm">PHP</span></div></div>
+          <div class="card glass rounded-3xl p-7 reveal"><h3 class="font-bold text-lg"><i class="fa-solid fa-mobile-screen-button text-purple-300 mr-2"></i>Mobile</h3><div class="flex flex-wrap gap-2 mt-5"><span class="tag rounded-full px-3 py-2 text-sm">Flutter</span><span class="tag rounded-full px-3 py-2 text-sm">Dart</span></div></div>
+          <div class="card glass rounded-3xl p-7 reveal"><h3 class="font-bold text-lg"><i class="fa-solid fa-screwdriver-wrench text-orange-300 mr-2"></i>Tools</h3><div class="flex flex-wrap gap-2 mt-5"><span class="tag rounded-full px-3 py-2 text-sm">Git</span><span class="tag rounded-full px-3 py-2 text-sm">GitHub</span><span class="tag rounded-full px-3 py-2 text-sm">VS Code</span><span class="tag rounded-full px-3 py-2 text-sm">Postman</span></div></div>
+          <div class="card glass rounded-3xl p-7 reveal"><h3 class="font-bold text-lg"><i class="fa-solid fa-brain text-pink-300 mr-2"></i>Focus</h3><div class="flex flex-wrap gap-2 mt-5"><span class="tag rounded-full px-3 py-2 text-sm">AI/ML</span><span class="tag rounded-full px-3 py-2 text-sm">EDA</span><span class="tag rounded-full px-3 py-2 text-sm">Data Visualization</span><span class="tag rounded-full px-3 py-2 text-sm">Problem Solving</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-24 bg-slate-950/50 border-y border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6">
+        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-7 reveal">
+          <div>
+            <p class="text-cyan-300 text-sm font-bold tracking-[.22em]">04 / PROJECTS</p>
+            <h2 class="heading text-4xl sm:text-6xl font-bold mt-3">Selected work</h2>
+            <p class="text-slate-400 mt-4 max-w-2xl">Projects pulled from the public repositories currently visible on my GitHub profile.</p>
+          </div>
+          <a href="https://github.com/husne786?tab=repositories" target="_blank" rel="noopener noreferrer" class="text-cyan-300 font-semibold hover:text-white transition">View all repositories <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i></a>
+        </div>
+
+        <div class="flex flex-wrap gap-2 mt-10 reveal">
+          <button class="filter-btn active px-4 py-2 rounded-full border border-slate-700 text-sm" data-filter="all">All</button>
+          <button class="filter-btn px-4 py-2 rounded-full border border-slate-700 text-sm" data-filter="data">Data Analytics</button>
+          <button class="filter-btn px-4 py-2 rounded-full border border-slate-700 text-sm" data-filter="development">Development</button>
+        </div>
+
+        <div id="projectGrid" class="grid md:grid-cols-2 xl:grid-cols-3 gap-6 mt-8">
+          <!-- Selected Data Analytics projects -->
+          <article class="project-card card glass rounded-3xl overflow-hidden reveal" data-category="data">
+            <div class="project-visual h-36 p-6 flex items-end justify-between"><i class="fa-solid fa-hospital text-4xl text-cyan-300"></i><span class="tag rounded-full px-3 py-1 text-xs">Excel</span></div>
+            <div class="p-7"><h3 class="text-xl font-bold">Hospital Emergency Room Data</h3><p class="text-slate-400 mt-3">Healthcare analysis focused on patient flow, admissions, wait-time patterns and actionable emergency-room insights.</p><a href="https://github.com/husne786/Hospital_Emergency-_Room_Data" target="_blank" rel="noopener noreferrer" class="inline-flex mt-6 text-cyan-300 font-semibold">View Repository <i class="fa-solid fa-arrow-right ml-2"></i></a></div>
+          </article>
+
+          <article class="project-card card glass rounded-3xl overflow-hidden reveal" data-category="data">
+            <div class="project-visual h-36 p-6 flex items-end justify-between"><i class="fa-solid fa-chart-column text-4xl text-blue-300"></i><span class="tag rounded-full px-3 py-1 text-xs">Python • Jupyter</span></div>
+            <div class="p-7"><h3 class="text-xl font-bold">Sales Data Analysis</h3><p class="text-slate-400 mt-3">Retail sales analysis covering cleaning, EDA, category performance, regional trends and business insights.</p><a href="https://github.com/husne786/Sales_Data_Analysis" target="_blank" rel="noopener noreferrer" class="inline-flex mt-6 text-cyan-300 font-semibold">View Repository <i class="fa-solid fa-arrow-right ml-2"></i></a></div>
+          </article>
+
+          <article class="project-card card glass rounded-3xl overflow-hidden reveal" data-category="data">
+            <div class="project-visual h-36 p-6 flex items-end justify-between"><i class="fa-solid fa-users text-4xl text-cyan-300"></i><span class="tag rounded-full px-3 py-1 text-xs">Python • Jupyter</span></div>
+            <div class="p-7"><h3 class="text-xl font-bold">HR Analytics</h3><p class="text-slate-400 mt-3">Workforce analysis covering employee demographics, attrition, travel patterns and HR trends.</p><a href="https://github.com/husne786/HR_Analytics" target="_blank" rel="noopener noreferrer" class="inline-flex mt-6 text-cyan-300 font-semibold">View Repository <i class="fa-solid fa-arrow-right ml-2"></i></a></div>
+          </article>
+
+          <article class="project-card card glass rounded-3xl overflow-hidden reveal" data-category="data">
+            <div class="project-visual h-36 p-6 flex items-end justify-between"><i class="fa-brands fa-spotify text-4xl text-emerald-300"></i><span class="tag rounded-full px-3 py-1 text-xs">Python • Jupyter</span></div>
+            <div class="p-7"><h3 class="text-xl font-bold">Spotify Songs Analysis</h3><p class="text-slate-400 mt-3">Exploratory analysis of Spotify song data to identify patterns, trends and relationships in music data.</p><a href="https://github.com/husne786/Spotify_Songs_Analysis" target="_blank" rel="noopener noreferrer" class="inline-flex mt-6 text-cyan-300 font-semibold">View Repository <i class="fa-solid fa-arrow-right ml-2"></i></a></div>
+          </article>
+
+          <!-- Selected Development projects -->
+          <article class="project-card card glass rounded-3xl overflow-hidden reveal" data-category="development">
+            <div class="project-visual h-36 p-6 flex items-end justify-between"><i class="fa-solid fa-blog text-4xl text-cyan-300"></i><span class="tag rounded-full px-3 py-1 text-xs">JavaScript</span></div>
+            <div class="p-7"><h3 class="text-xl font-bold">Ayan's Blogs — CMS</h3><p class="text-slate-400 mt-3">Content management system repository with a separate backend and frontend structure.</p><a href="https://github.com/husne786/Content-Management-System" target="_blank" rel="noopener noreferrer" class="inline-flex mt-6 text-cyan-300 font-semibold">View Repository <i class="fa-solid fa-arrow-right ml-2"></i></a></div>
+          </article>
+
+          <article class="project-card card glass rounded-3xl overflow-hidden reveal" data-category="development">
+            <div class="project-visual h-36 p-6 flex items-end justify-between"><i class="fa-solid fa-dumbbell text-4xl text-purple-300"></i><span class="tag rounded-full px-3 py-1 text-xs">Dart • Flutter</span></div>
+            <div class="p-7"><h3 class="text-xl font-bold">Gym &amp; Fitness Management App</h3><p class="text-slate-400 mt-3">Flutter-based mobile application project for gym and fitness management.</p><a href="https://github.com/husne786/Gym_Fitness_Mangament_App" target="_blank" rel="noopener noreferrer" class="inline-flex mt-6 text-cyan-300 font-semibold">View Repository <i class="fa-solid fa-arrow-right ml-2"></i></a></div>
+          </article>
+        </div>
+
+        <div class="mt-10 text-center">
+          <p class="text-sm text-slate-500"><i class="fa-solid fa-circle-info mr-1"></i> Live Demo buttons are intentionally not fabricated. Add a demo URL only after deploying the corresponding project.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURRENTLY LEARNING -->
+    <section class="py-20">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6">
+        <div class="reveal text-center">
+          <p class="text-cyan-300 text-sm font-bold tracking-[.22em]">05 / CURRENTLY LEARNING</p>
+          <h2 class="heading text-4xl sm:text-6xl font-bold mt-3">Growing every day</h2>
+          <p class="text-slate-400 mt-4">Focused on strengthening the skills most relevant to data analytics roles.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-5 mt-12">
+          <div class="card glass rounded-3xl p-7 reveal"><i class="fa-solid fa-chart-column text-2xl text-cyan-300"></i><h3 class="text-xl font-bold mt-5">Power BI</h3><p class="text-slate-400 mt-2">Interactive dashboards, data modeling and analytical storytelling.</p></div>
+          <div class="card glass rounded-3xl p-7 reveal"><i class="fa-solid fa-database text-2xl text-emerald-300"></i><h3 class="text-xl font-bold mt-5">SQL</h3><p class="text-slate-400 mt-2">Stronger querying, aggregation and analytical problem solving.</p></div>
+          <div class="card glass rounded-3xl p-7 reveal"><i class="fa-brands fa-python text-2xl text-blue-300"></i><h3 class="text-xl font-bold mt-5">Python Analytics</h3><p class="text-slate-400 mt-2">Data cleaning, automation, visualization and practical analysis.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="py-24">
+      <div class="max-w-5xl mx-auto px-5 sm:px-6">
+        <div class="reveal text-center"><p class="text-cyan-300 text-sm font-bold tracking-[.22em]">06 / EDUCATION</p><h2 class="heading text-4xl sm:text-6xl font-bold mt-3">Education</h2></div>
+        <div class="mt-12 space-y-5">
+          <div class="card glass rounded-3xl p-7 reveal flex flex-col sm:flex-row sm:justify-between gap-5">
+            <div><h3 class="text-xl font-bold">B.Tech — Computer Science &amp; Engineering (AI/ML)</h3><p class="text-cyan-300 mt-2">RV Institute of Technology</p></div>
+            <div class="text-slate-400 sm:text-right">2023 — 2027</div>
+          </div>
+          <div class="card glass rounded-3xl p-7 reveal flex flex-col sm:flex-row sm:justify-between gap-5">
+            <div><h3 class="text-xl font-bold">Intermediate (MPC)</h3><p class="text-slate-400 mt-2">Sri Chaitanya College, Guntur</p></div>
+            <div class="text-slate-400 sm:text-right">2021 — 2023</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="py-24 bg-slate-950/50 border-y border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6">
+        <div class="reveal text-center">
+          <p class="text-cyan-300 text-sm font-bold tracking-[.22em]">07 / CERTIFICATIONS</p>
+          <h2 class="heading text-4xl sm:text-6xl font-bold mt-3">Verified learning</h2>
+          <p class="text-slate-400 mt-4">Certificates currently available in this portfolio.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+          <button class="card glass rounded-3xl p-6 text-left reveal" data-cert="css3-infosys.jpeg"><div class="text-cyan-300 text-3xl"><i class="fa-brands fa-css3-alt"></i></div><h3 class="font-bold text-lg mt-5">CSS3</h3><p class="text-slate-400 text-sm mt-1">Infosys Springboard • Sep 2025</p><span class="inline-block mt-5 text-cyan-300 text-sm">View certificate →</span></button>
+          <button class="card glass rounded-3xl p-6 text-left reveal" data-cert="html5-infosys.jpeg"><div class="text-orange-300 text-3xl"><i class="fa-brands fa-html5"></i></div><h3 class="font-bold text-lg mt-5">HTML5 — The Language</h3><p class="text-slate-400 text-sm mt-1">Infosys Springboard • Sep 2025</p><span class="inline-block mt-5 text-cyan-300 text-sm">View certificate →</span></button>
+          <button class="card glass rounded-3xl p-6 text-left reveal" data-cert="PowerBI_certificate.png"><div class="text-yellow-300 text-3xl"><i class="fa-solid fa-chart-simple"></i></div><h3 class="font-bold text-lg mt-5">30 Days Power BI Micro Course</h3><p class="text-slate-400 text-sm mt-1">SkillCourse • Jul 2026</p><span class="inline-block mt-5 text-cyan-300 text-sm">View certificate →</span></button>
+          <button class="card glass rounded-3xl p-6 text-left reveal" data-cert="sql-hackerrank.png"><div class="text-emerald-300 text-3xl"><i class="fa-solid fa-database"></i></div><h3 class="font-bold text-lg mt-5">SQL (Basic)</h3><p class="text-slate-400 text-sm mt-1">HackerRank • Aug 2025</p><span class="inline-block mt-5 text-cyan-300 text-sm">View certificate →</span></button>
+          <button class="card glass rounded-3xl p-6 text-left reveal" data-cert="tata-genai.png"><div class="text-blue-300 text-3xl"><i class="fa-solid fa-robot"></i></div><h3 class="font-bold text-lg mt-5">GenAI Powered Data Analytics Job Simulation</h3><p class="text-slate-400 text-sm mt-1">Tata Group / Forage • Jul 2026</p><span class="inline-block mt-5 text-cyan-300 text-sm">View certificate →</span></button>
+          <button class="card glass rounded-3xl p-6 text-left reveal" data-cert="deloitte-analytics.png"><div class="text-blue-300 text-3xl"><i class="fa-solid fa-magnifying-glass-chart"></i></div><h3 class="font-bold text-lg mt-5">Data Analytics Job Simulation</h3><p class="text-slate-400 text-sm mt-1">Deloitte / Forage • Jul 2026</p><span class="inline-block mt-5 text-cyan-300 text-sm">View certificate →</span></button>
+          <button class="card glass rounded-3xl p-6 text-left reveal" data-cert="wadhwani-ignite.png"><div class="text-orange-300 text-3xl"><i class="fa-solid fa-rocket"></i></div><h3 class="font-bold text-lg mt-5">Ignite India Program</h3><p class="text-slate-400 text-sm mt-1">Wadhwani Foundation • Nov 2025</p><span class="inline-block mt-5 text-cyan-300 text-sm">View certificate →</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-24">
+      <div class="max-w-5xl mx-auto px-5 sm:px-6">
+        <div class="reveal text-center">
+          <p class="text-cyan-300 text-sm font-bold tracking-[.22em]">08 / CONTACT</p>
+          <h2 class="heading text-4xl sm:text-6xl font-bold mt-3">Let’s build something useful.</h2>
+          <p class="text-slate-400 mt-4">Open to full-time opportunities, internships and collaborations.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-[.75fr_1.25fr] gap-6 mt-12">
+          <div class="glass rounded-3xl p-7 reveal">
+            <h3 class="text-2xl font-bold">Contact details</h3>
+            <div class="mt-7 space-y-5">
+              <a href="mailto:shaikhusnefatima@gmail.com" class="flex gap-4 items-start group"><span class="w-11 h-11 rounded-xl bg-cyan-400/10 grid place-items-center text-cyan-300"><i class="fa-solid fa-envelope"></i></span><span><span class="block text-sm text-slate-500">Email</span><span class="group-hover:text-cyan-300 transition">shaikhusnefatima@gmail.com</span></span></a>
+              <a href="tel:+919959578728" class="flex gap-4 items-start group"><span class="w-11 h-11 rounded-xl bg-cyan-400/10 grid place-items-center text-cyan-300"><i class="fa-solid fa-phone"></i></span><span><span class="block text-sm text-slate-500">Phone</span><span class="group-hover:text-cyan-300 transition">+91 99595 78728</span></span></a>
+              <a href="https://github.com/husne786" target="_blank" rel="noopener noreferrer" class="flex gap-4 items-start group"><span class="w-11 h-11 rounded-xl bg-cyan-400/10 grid place-items-center text-cyan-300"><i class="fa-brands fa-github"></i></span><span><span class="block text-sm text-slate-500">GitHub</span><span class="group-hover:text-cyan-300 transition">github.com/husne786</span></span></a>
+              <a href="https://linkedin.com/in/shaikhusnefatima" target="_blank" rel="noopener noreferrer" class="flex gap-4 items-start group"><span class="w-11 h-11 rounded-xl bg-cyan-400/10 grid place-items-center text-cyan-300"><i class="fa-brands fa-linkedin"></i></span><span><span class="block text-sm text-slate-500">LinkedIn</span><span class="group-hover:text-cyan-300 transition">linkedin.com/in/shaikhusnefatima</span></span></a>
+            </div>
+          </div>
+
+          <!-- IMPORTANT: replace YOUR_FORMSPREE_FORM_ID after creating a Formspree form -->
+          <form id="contactForm" action="https://formspree.io/f/xvkpakgg" method="POST" class="glass rounded-3xl p-7 reveal space-y-5">
+            <input type="hidden" name="_subject" value="New Portfolio Contact — Shaik Husne Fatima">
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div><label class="block text-sm text-slate-400 mb-2" for="name">Name</label><input id="name" name="name" type="text" required class="w-full bg-slate-950/70 border border-slate-700 rounded-2xl px-5 py-4 outline-none focus:border-cyan-400 transition" placeholder="Your name"></div>
+              <div><label class="block text-sm text-slate-400 mb-2" for="email">Email</label><input id="email" name="email" type="email" required class="w-full bg-slate-950/70 border border-slate-700 rounded-2xl px-5 py-4 outline-none focus:border-cyan-400 transition" placeholder="you@example.com"></div>
+              <div><label class="block text-sm text-slate-400 mb-2" for="mobile">Mobile Number</label><input id="mobile" name="mobile" type="tel" class="w-full bg-slate-950/70 border border-slate-700 rounded-2xl px-5 py-4 outline-none focus:border-cyan-400 transition" placeholder="Your mobile number"></div>
+            </div>
+            <div><label class="block text-sm text-slate-400 mb-2" for="message">Message</label><textarea id="message" name="message" rows="6" required class="w-full bg-slate-950/70 border border-slate-700 rounded-2xl px-5 py-4 outline-none focus:border-cyan-400 transition resize-y" placeholder="Tell me about the opportunity..."></textarea></div>
+            <button type="submit" class="w-full py-4 rounded-2xl bg-gradient-to-r from-cyan-500 to-blue-600 font-bold hover:brightness-110 transition"><i class="fa-solid fa-paper-plane mr-2"></i> Send Message</button>
+            <p id="formStatus" class="text-sm text-slate-500 text-center" role="status" aria-live="polite">I’ll get your message by email.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="py-20">
+    <div class="max-w-5xl mx-auto px-5 sm:px-6">
+      <div class="glass rounded-3xl p-8 sm:p-12 text-center reveal">
+        <p class="text-cyan-300 text-sm font-bold tracking-[.22em]">LET’S CONNECT</p>
+        <h2 class="heading text-3xl sm:text-5xl font-bold mt-3">Looking for an aspiring Data Analyst?</h2>
+        <p class="text-slate-400 mt-4 max-w-2xl mx-auto">I’m open to internships, entry-level opportunities and meaningful analytics projects.</p>
+        <div class="flex flex-wrap justify-center gap-3 mt-7"><a href="#projects" class="px-6 py-3 rounded-2xl bg-white text-slate-950 font-bold">View Projects</a><a href="#contact" class="px-6 py-3 rounded-2xl border border-cyan-400/50 text-cyan-300 font-bold">Contact Me</a></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-slate-800/70 bg-black/30 py-10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500">
+      <div><p>© <span id="year"></span> Shaik Husne Fatima</p><p class="mt-1">Aspiring Data Analyst • CSE (AI &amp; ML)</p></div>
+      <div class="flex gap-5"><a href="https://github.com/husne786" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300">GitHub</a><a href="https://linkedin.com/in/shaikhusnefatima" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300">LinkedIn</a><a href="#home" class="hover:text-cyan-300">Back to top</a></div>
+    </div>
+  </footer>
+
+  <button id="backTop" class="backtop fixed bottom-6 right-6 z-40 w-12 h-12 rounded-2xl bg-cyan-400 text-slate-950 font-bold shadow-lg shadow-cyan-400/20" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- CERTIFICATE MODAL -->
+  <div id="certModal" class="modal fixed inset-0 z-[70] items-center justify-center bg-black/80 backdrop-blur-md p-4">
+    <div class="relative max-w-5xl w-full max-h-[92vh] glass rounded-3xl p-3 sm:p-5">
+      <button id="closeModal" class="absolute -top-3 -right-3 w-11 h-11 rounded-full bg-white text-slate-950 font-bold z-10" aria-label="Close certificate"><i class="fa-solid fa-xmark"></i></button>
+      <img id="certImage" src="" alt="Certificate" class="w-full max-h-[84vh] object-contain rounded-2xl bg-white">
+    </div>
+  </div>
+
+  <script>
+    // Mobile navigation
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+    menuBtn?.addEventListener("click", () => {
+      const isOpen = mobileMenu.classList.toggle("open");
+      menuBtn.innerHTML = isOpen ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+      menuBtn.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
+    });
+    mobileMenu?.querySelectorAll("a").forEach(a => a.addEventListener("click", () => mobileMenu.classList.remove("open")));
+
+    // Scroll reveal
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add("show"); });
+    }, {threshold:.08});
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+    // Active nav
+    const sections = [...document.querySelectorAll("section[id]")];
+    const navLinks = [...document.querySelectorAll(".nav-link")];
+    window.addEventListener("scroll", () => {
+      let current = "about";
+      sections.forEach(s => { if (window.scrollY >= s.offsetTop - 180) current = s.id; });
+      navLinks.forEach(link => link.classList.toggle("active", link.getAttribute("href") === "#" + current));
+      document.getElementById("backTop").classList.toggle("show", window.scrollY > 500);
+    }, {passive:true});
+
+    document.getElementById("backTop").addEventListener("click", () => window.scrollTo({top:0,behavior:"smooth"}));
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Project filters
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const filter = btn.dataset.filter;
+        document.querySelectorAll(".project-card").forEach(card => {
+          const show = filter === "all" || card.dataset.category === filter;
+          card.style.display = show ? "" : "none";
+        });
+      });
+    });
+
+    // Certificate modal
+    const certModal = document.getElementById("certModal");
+    const certImage = document.getElementById("certImage");
+    document.querySelectorAll("[data-cert]").forEach(card => {
+      card.addEventListener("click", () => {
+        certImage.src = card.dataset.cert;
+        certModal.classList.add("open");
+        document.body.style.overflow = "hidden";
+      });
+    });
+    function closeCert(){
+      certModal.classList.remove("open");
+      document.body.style.overflow = "";
+      certImage.src = "";
+    }
+    document.getElementById("closeModal").addEventListener("click", closeCert);
+    certModal.addEventListener("click", e => { if(e.target === certModal) closeCert(); });
+    document.addEventListener("keydown", e => { if(e.key === "Escape") closeCert(); });
+
+    // Contact form: submit without leaving the portfolio page.
+    const contactForm = document.getElementById("contactForm");
+    const formStatus = document.getElementById("formStatus");
+    contactForm?.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const button = contactForm.querySelector('button[type="submit"]');
+      const originalButton = button.innerHTML;
+      button.disabled = true;
+      button.innerHTML = '<i class="fa-solid fa-spinner fa-spin mr-2"></i>Sending...';
+      formStatus.textContent = "Sending your message...";
+      formStatus.className = "text-sm text-cyan-300 text-center";
+      try {
+        const response = await fetch(contactForm.action, { method: "POST", body: new FormData(contactForm), headers: { "Accept": "application/json" } });
+        if (!response.ok) throw new Error("Form submission failed");
+        contactForm.reset();
+        formStatus.textContent = "✓ Message sent successfully! Thank you for reaching out.";
+        formStatus.className = "text-sm text-emerald-300 text-center";
+      } catch (error) {
+        formStatus.textContent = "✕ Something went wrong. Please try again or email me directly.";
+        formStatus.className = "text-sm text-rose-300 text-center";
+      } finally {
+        button.disabled = false;
+        button.innerHTML = originalButton;
+      }
+    });
+  </script>
+</body>
+</html>
